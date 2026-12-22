@@ -2,7 +2,7 @@
 
 Edit the six shared skills under `skills/`. Their dependency and resource lists live in `profile.json`. Select them through each consumer's `worktree-profile.json`. Keep project launchers, build configuration, test selection and evidence boundaries with the consuming project.
 
-The three original OMNeT++ skills also ship in standalone INET packages. Run `python3 ../worktree-tools/sync-bundles.py` to detect drift and review any differences before updating those copies. Keep generated INET metadata consistent with the INET suite manifest.
+All six skills ship in the default standalone INET package. The core profile carries fixture, run, conformance and event log guidance. The results profile adds analysis and plotting. Run `python3 ../worktree-tools/sync-bundles.py` to detect drift and review any differences before updating those copies. Edit common guidance here. Generate `agents/openai.yaml` from the INET suite manifest and mirror it here when the metadata changes.
 
 ## Checks
 
